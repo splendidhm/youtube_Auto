@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# 환경 변수
+.env
+.env.local
+
+# API 키 및 인증 정보
+config_local.py
+client_secrets.json
+token.json
+
+# 출력 파일
+output/
+*.mp4
+*.mp3
+*.wav
+*.jpg
+*.png
+
+# 로그
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 데이터 파일 (선택적)
+data/topics.json
+data/history.json

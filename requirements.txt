@@ -1,0 +1,28 @@
+# 유튜브 쇼츠 자동 생성 프로그램 의존성
+
+# OpenAI API (주제/대본 생성)
+openai>=1.0.0
+
+# 영상 편집
+moviepy>=1.0.3
+Pillow>=10.0.0
+
+# TTS (음성 생성)
+elevenlabs>=0.2.0
+gtts>=2.5.0
+pyttsx3>=2.90
+
+# YouTube API
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.1
+google-auth-oauthlib>=1.1.0
+
+# HTTP 요청
+requests>=2.31.0
+
+# 스케줄러
+schedule>=1.2.0
+
+# 기타
+python-dotenv>=1.0.0
+PyQt5>=5.15.0
